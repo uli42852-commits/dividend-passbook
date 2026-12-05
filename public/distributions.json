@@ -1,13 +1,17 @@
 {
- "updatedAt": "2026-11-28",
+ "updatedAt": "2026-12-05",
  "source": "Yahoo Finance",
  "tickers": {
   "329200": {
    "currency": "KRW",
-   "price": 3675,
-   "priceDate": "2026-11-27",
-   "change1y": -0.1704,
+   "price": 3590,
+   "priceDate": "2026-12-04",
+   "change1y": -0.2013,
    "distributions": [
+    {
+     "exDate": "2026-11-27",
+     "amount": 33
+    },
     {
      "exDate": "2026-10-29",
      "amount": 33
@@ -51,18 +55,14 @@
     {
      "exDate": "2025-12-29",
      "amount": 33
-    },
-    {
-     "exDate": "2025-11-27",
-     "amount": 33
     }
    ]
   },
   "402970": {
    "currency": "KRW",
-   "price": 15235,
-   "priceDate": "2026-11-27",
-   "change1y": 0.1769,
+   "price": 15100,
+   "priceDate": "2026-12-04",
+   "change1y": 0.147,
    "distributions": [
     {
      "exDate": "2026-11-12",
@@ -116,10 +116,14 @@
   },
   "429000": {
    "currency": "KRW",
-   "price": 13840,
-   "priceDate": "2026-11-27",
-   "change1y": 0.0671,
+   "price": 13515,
+   "priceDate": "2026-12-04",
+   "change1y": 0.038,
    "distributions": [
+    {
+     "exDate": "2026-11-27",
+     "amount": 20
+    },
     {
      "exDate": "2026-10-29",
      "amount": 21
@@ -163,18 +167,14 @@
     {
      "exDate": "2025-12-29",
      "amount": 25
-    },
-    {
-     "exDate": "2025-11-27",
-     "amount": 20
     }
    ]
   },
   "441640": {
    "currency": "KRW",
-   "price": 11495,
-   "priceDate": "2026-11-27",
-   "change1y": -0.1002,
+   "price": 11390,
+   "priceDate": "2026-12-04",
+   "change1y": -0.1164,
    "distributions": [
     {
      "exDate": "2026-11-12",
@@ -228,10 +228,14 @@
   },
   "446720": {
    "currency": "KRW",
-   "price": 13705,
-   "priceDate": "2026-11-27",
-   "change1y": 0.1744,
+   "price": 13585,
+   "priceDate": "2026-12-04",
+   "change1y": 0.1435,
    "distributions": [
+    {
+     "exDate": "2026-11-27",
+     "amount": 26
+    },
     {
      "exDate": "2026-10-29",
      "amount": 32
@@ -275,19 +279,19 @@
     {
      "exDate": "2025-12-29",
      "amount": 37
-    },
-    {
-     "exDate": "2025-11-27",
-     "amount": 35
     }
    ]
   },
   "452360": {
    "currency": "KRW",
-   "price": 13790,
-   "priceDate": "2026-11-27",
-   "change1y": 0.2686,
+   "price": 13795,
+   "priceDate": "2026-12-04",
+   "change1y": 0.2581,
    "distributions": [
+    {
+     "exDate": "2026-11-27",
+     "amount": 25
+    },
     {
      "exDate": "2026-10-29",
      "amount": 33
@@ -331,19 +335,19 @@
     {
      "exDate": "2025-12-29",
      "amount": 34
-    },
-    {
-     "exDate": "2025-11-27",
-     "amount": 32
     }
    ]
   },
   "458730": {
    "currency": "KRW",
-   "price": 14990,
-   "priceDate": "2026-11-27",
-   "change1y": 0.1771,
+   "price": 14830,
+   "priceDate": "2026-12-04",
+   "change1y": 0.1469,
    "distributions": [
+    {
+     "exDate": "2026-11-27",
+     "amount": 30
+    },
     {
      "exDate": "2026-10-29",
      "amount": 35
@@ -387,19 +391,19 @@
     {
      "exDate": "2025-12-29",
      "amount": 40
-    },
-    {
-     "exDate": "2025-11-27",
-     "amount": 38
     }
    ]
   },
   "458760": {
    "currency": "KRW",
-   "price": 10780,
-   "priceDate": "2026-11-27",
-   "change1y": 0.0894,
+   "price": 10680,
+   "priceDate": "2026-12-04",
+   "change1y": 0.0643,
    "distributions": [
+    {
+     "exDate": "2026-11-27",
+     "amount": 85
+    },
     {
      "exDate": "2026-10-29",
      "amount": 86
@@ -443,19 +447,19 @@
     {
      "exDate": "2025-12-29",
      "amount": 88
-    },
-    {
-     "exDate": "2025-11-27",
-     "amount": 87
     }
    ]
   },
   "472150": {
    "currency": "KRW",
-   "price": 13420,
-   "priceDate": "2026-11-27",
-   "change1y": 0.0452,
+   "price": 14490,
+   "priceDate": "2026-12-04",
+   "change1y": 0.1155,
    "distributions": [
+    {
+     "exDate": "2026-11-27",
+     "amount": 260
+    },
     {
      "exDate": "2026-10-29",
      "amount": 325
@@ -499,18 +503,14 @@
     {
      "exDate": "2025-12-29",
      "amount": 270
-    },
-    {
-     "exDate": "2025-11-27",
-     "amount": 255
     }
    ]
   },
   "489250": {
    "currency": "KRW",
-   "price": 12870,
-   "priceDate": "2026-11-27",
-   "change1y": 0.1759,
+   "price": 12780,
+   "priceDate": "2026-12-04",
+   "change1y": 0.1482,
    "distributions": [
     {
      "exDate": "2026-11-12",
@@ -564,10 +564,14 @@
   },
   "ADC": {
    "currency": "USD",
-   "price": 73.15,
-   "priceDate": "2026-11-27",
-   "change1y": -0.0275,
+   "price": 72.79,
+   "priceDate": "2026-12-04",
+   "change1y": -0.015,
    "distributions": [
+    {
+     "exDate": "2026-11-30",
+     "amount": 0.271
+    },
     {
      "exDate": "2026-10-30",
      "amount": 0.271
@@ -611,19 +615,19 @@
     {
      "exDate": "2025-12-31",
      "amount": 0.262
-    },
-    {
-     "exDate": "2025-11-28",
-     "amount": 0.262
     }
    ]
   },
   "AGNC": {
    "currency": "USD",
-   "price": 8.36,
-   "priceDate": "2026-11-27",
-   "change1y": -0.2031,
+   "price": 7.88,
+   "priceDate": "2026-12-04",
+   "change1y": -0.258,
    "distributions": [
+    {
+     "exDate": "2026-11-30",
+     "amount": 0.12
+    },
     {
      "exDate": "2026-10-30",
      "amount": 0.12
@@ -667,18 +671,14 @@
     {
      "exDate": "2025-12-31",
      "amount": 0.12
-    },
-    {
-     "exDate": "2025-11-28",
-     "amount": 0.12
     }
    ]
   },
   "AIYY": {
    "currency": "USD",
-   "price": 5.8332,
-   "priceDate": "2026-11-27",
-   "change1y": -0.6978,
+   "price": 3.86,
+   "priceDate": "2026-12-04",
+   "change1y": -0.8039,
    "distributions": [
     {
      "exDate": "2026-11-27",
@@ -887,18 +887,14 @@
     {
      "exDate": "2025-12-04",
      "amount": 0.377
-    },
-    {
-     "exDate": "2025-11-28",
-     "amount": 0.27
     }
    ]
   },
   "AMDY": {
    "currency": "USD",
-   "price": 32.8,
-   "priceDate": "2026-11-27",
-   "change1y": -0.1717,
+   "price": 34.28,
+   "priceDate": "2026-12-04",
+   "change1y": -0.1255,
    "distributions": [
     {
      "exDate": "2026-11-27",
@@ -1107,18 +1103,14 @@
     {
      "exDate": "2025-12-04",
      "amount": 0.77
-    },
-    {
-     "exDate": "2025-11-28",
-     "amount": 0.55
     }
    ]
   },
   "AMZY": {
    "currency": "USD",
-   "price": 10.07,
-   "priceDate": "2026-11-27",
-   "change1y": -0.2634,
+   "price": 10,
+   "priceDate": "2026-12-04",
+   "change1y": -0.2526,
    "distributions": [
     {
      "exDate": "2026-11-27",
@@ -1327,19 +1319,19 @@
     {
      "exDate": "2025-12-04",
      "amount": 0.195
-    },
-    {
-     "exDate": "2025-11-28",
-     "amount": 0.083
     }
    ]
   },
   "APLE": {
    "currency": "USD",
-   "price": 19.77,
-   "priceDate": "2026-11-27",
-   "change1y": 0.6627,
+   "price": 20.13,
+   "priceDate": "2026-12-04",
+   "change1y": 0.7294,
    "distributions": [
+    {
+     "exDate": "2026-11-30",
+     "amount": 0.08
+    },
     {
      "exDate": "2026-10-30",
      "amount": 0.08
@@ -1383,18 +1375,14 @@
     {
      "exDate": "2025-12-31",
      "amount": 0.08
-    },
-    {
-     "exDate": "2025-11-28",
-     "amount": 0.08
     }
    ]
   },
   "APLY": {
    "currency": "USD",
-   "price": 12.1296,
-   "priceDate": "2026-11-27",
-   "change1y": -0.1274,
+   "price": 11.75,
+   "priceDate": "2026-12-04",
+   "change1y": -0.1442,
    "distributions": [
     {
      "exDate": "2026-11-27",
@@ -1603,18 +1591,14 @@
     {
      "exDate": "2025-12-04",
      "amount": 0.118
-    },
-    {
-     "exDate": "2025-11-28",
-     "amount": 0.066
     }
    ]
   },
   "ARR": {
    "currency": "USD",
-   "price": 11.87,
-   "priceDate": "2026-11-27",
-   "change1y": -0.3225,
+   "price": 11.73,
+   "priceDate": "2026-12-04",
+   "change1y": -0.3328,
    "distributions": [
     {
      "exDate": "2026-11-16",
@@ -1668,9 +1652,9 @@
   },
   "BABO": {
    "currency": "USD",
-   "price": 5.43,
-   "priceDate": "2026-11-27",
-   "change1y": -0.6221,
+   "price": 5.175,
+   "priceDate": "2026-12-04",
+   "change1y": -0.6381,
    "distributions": [
     {
      "exDate": "2026-11-27",
@@ -1879,18 +1863,14 @@
     {
      "exDate": "2025-12-04",
      "amount": 0.238
-    },
-    {
-     "exDate": "2025-11-28",
-     "amount": 0.138
     }
    ]
   },
   "BRKC": {
    "currency": "USD",
-   "price": 42.141,
-   "priceDate": "2026-11-27",
-   "change1y": -0.0977,
+   "price": 41.99,
+   "priceDate": "2026-12-04",
+   "change1y": -0.0823,
    "distributions": [
     {
      "exDate": "2026-11-27",
@@ -2099,19 +2079,19 @@
     {
      "exDate": "2025-12-04",
      "amount": 0.264
-    },
-    {
-     "exDate": "2025-11-28",
-     "amount": 0.167
     }
    ]
   },
   "BST": {
    "currency": "USD",
-   "price": 42.98,
-   "priceDate": "2026-11-27",
-   "change1y": 0.0498,
+   "price": 43.61,
+   "priceDate": "2026-12-04",
+   "change1y": 0.058,
    "distributions": [
+    {
+     "exDate": "2026-12-04",
+     "amount": 2.362
+    },
     {
      "exDate": "2026-11-13",
      "amount": 0.25
@@ -2164,10 +2144,14 @@
   },
   "CHPY": {
    "currency": "USD",
-   "price": 47.26,
-   "priceDate": "2026-11-27",
-   "change1y": -0.1586,
+   "price": 48.25,
+   "priceDate": "2026-12-04",
+   "change1y": -0.1633,
    "distributions": [
+    {
+     "exDate": "2026-12-02",
+     "amount": 0.376
+    },
     {
      "exDate": "2026-11-25",
      "amount": 0.385
@@ -2375,18 +2359,14 @@
     {
      "exDate": "2025-12-10",
      "amount": 0.398
-    },
-    {
-     "exDate": "2025-12-03",
-     "amount": 0.435
     }
    ]
   },
   "CLM": {
    "currency": "USD",
-   "price": 5.62,
-   "priceDate": "2026-11-27",
-   "change1y": -0.3221,
+   "price": 5.39,
+   "priceDate": "2026-12-04",
+   "change1y": -0.3529,
    "distributions": [
     {
      "exDate": "2026-11-13",
@@ -2440,9 +2420,9 @@
   },
   "CONY": {
    "currency": "USD",
-   "price": 11.16,
-   "priceDate": "2026-11-27",
-   "change1y": -0.7665,
+   "price": 9.5,
+   "priceDate": "2026-12-04",
+   "change1y": -0.7958,
    "distributions": [
     {
      "exDate": "2026-11-27",
@@ -2651,18 +2631,14 @@
     {
      "exDate": "2025-12-04",
      "amount": 1.131
-    },
-    {
-     "exDate": "2025-11-28",
-     "amount": 0.66
     }
    ]
   },
   "CRF": {
    "currency": "USD",
-   "price": 5.42,
-   "priceDate": "2026-11-27",
-   "change1y": -0.3217,
+   "price": 5.23,
+   "priceDate": "2026-12-04",
+   "change1y": -0.3479,
    "distributions": [
     {
      "exDate": "2026-11-13",
@@ -2716,9 +2692,9 @@
   },
   "CRSH": {
    "currency": "USD",
-   "price": 15.85,
-   "priceDate": "2026-11-27",
-   "change1y": -0.4319,
+   "price": 15.27,
+   "priceDate": "2026-12-04",
+   "change1y": -0.4138,
    "distributions": [
     {
      "exDate": "2026-11-27",
@@ -2927,18 +2903,14 @@
     {
      "exDate": "2025-12-04",
      "amount": 0.333
-    },
-    {
-     "exDate": "2025-11-28",
-     "amount": 0.45
     }
    ]
   },
   "CSWC": {
    "currency": "USD",
-   "price": 23.67,
-   "priceDate": "2026-11-27",
-   "change1y": 0.0999,
+   "price": 23.85,
+   "priceDate": "2026-12-04",
+   "change1y": 0.09,
    "distributions": [
     {
      "exDate": "2026-11-13",
@@ -2992,9 +2964,9 @@
   },
   "CVNY": {
    "currency": "USD",
-   "price": 17.57,
-   "priceDate": "2026-11-27",
-   "change1y": -0.5078,
+   "price": 17.92,
+   "priceDate": "2026-12-04",
+   "change1y": -0.518,
    "distributions": [
     {
      "exDate": "2026-11-27",
@@ -3203,18 +3175,14 @@
     {
      "exDate": "2025-12-04",
      "amount": 0.886
-    },
-    {
-     "exDate": "2025-11-28",
-     "amount": 0.411
     }
    ]
   },
   "DFP": {
    "currency": "USD",
-   "price": 18.8,
-   "priceDate": "2026-11-27",
-   "change1y": -0.1194,
+   "price": 18.71,
+   "priceDate": "2026-12-04",
+   "change1y": -0.1107,
    "distributions": [
     {
      "exDate": "2026-11-20",
@@ -3268,9 +3236,9 @@
   },
   "DIPS": {
    "currency": "USD",
-   "price": 36.68,
-   "priceDate": "2026-11-27",
-   "change1y": -0.3438,
+   "price": 38.8,
+   "priceDate": "2026-12-04",
+   "change1y": -0.2818,
    "distributions": [
     {
      "exDate": "2026-11-27",
@@ -3479,18 +3447,14 @@
     {
      "exDate": "2025-12-04",
      "amount": 0.755
-    },
-    {
-     "exDate": "2025-11-28",
-     "amount": 1.24
     }
    ]
   },
   "DIV": {
    "currency": "USD",
-   "price": 18.82,
-   "priceDate": "2026-11-27",
-   "change1y": 0.0543,
+   "price": 18.69,
+   "priceDate": "2026-12-04",
+   "change1y": 0.0656,
    "distributions": [
     {
      "exDate": "2026-11-04",
@@ -3535,18 +3499,14 @@
     {
      "exDate": "2025-12-30",
      "amount": 0.104
-    },
-    {
-     "exDate": "2025-12-03",
-     "amount": 0.104
     }
    ]
   },
   "DIVO": {
    "currency": "USD",
-   "price": 45.66,
-   "priceDate": "2026-11-27",
-   "change1y": 0.0007,
+   "price": 45.71,
+   "priceDate": "2026-12-04",
+   "change1y": 0.0048,
    "distributions": [
     {
      "exDate": "2026-11-27",
@@ -3600,9 +3560,9 @@
   },
   "DOC": {
    "currency": "USD",
-   "price": 20.96,
-   "priceDate": "2026-11-27",
-   "change1y": 0.1479,
+   "price": 20.7,
+   "priceDate": "2026-12-04",
+   "change1y": 0.2162,
    "distributions": [
     {
      "exDate": "2026-11-13",
@@ -3656,9 +3616,9 @@
   },
   "DRAY": {
    "currency": "USD",
-   "price": 9.219,
-   "priceDate": "2026-11-27",
-   "change1y": -0.7124,
+   "price": 9.115,
+   "priceDate": "2026-12-04",
+   "change1y": -0.7144,
    "distributions": [
     {
      "exDate": "2026-11-27",
@@ -3867,18 +3827,14 @@
     {
      "exDate": "2025-12-04",
      "amount": 0.674
-    },
-    {
-     "exDate": "2025-11-28",
-     "amount": 0.558
     }
    ]
   },
   "DX": {
    "currency": "USD",
-   "price": 10.2,
-   "priceDate": "2026-11-27",
-   "change1y": -0.2719,
+   "price": 9.95,
+   "priceDate": "2026-12-04",
+   "change1y": -0.2908,
    "distributions": [
     {
      "exDate": "2026-11-23",
@@ -3932,9 +3888,9 @@
   },
   "ECC": {
    "currency": "USD",
-   "price": 2.54,
-   "priceDate": "2026-11-27",
-   "change1y": -0.5949,
+   "price": 2.72,
+   "priceDate": "2026-12-04",
+   "change1y": -0.5689,
    "distributions": [
     {
      "exDate": "2026-11-10",
@@ -3988,10 +3944,14 @@
   },
   "EFC": {
    "currency": "USD",
-   "price": 11.55,
-   "priceDate": "2026-11-27",
-   "change1y": -0.1569,
+   "price": 11.18,
+   "priceDate": "2026-12-04",
+   "change1y": -0.1851,
    "distributions": [
+    {
+     "exDate": "2026-11-30",
+     "amount": 0.13
+    },
     {
      "exDate": "2026-10-30",
      "amount": 0.13
@@ -4035,18 +3995,14 @@
     {
      "exDate": "2025-12-31",
      "amount": 0.13
-    },
-    {
-     "exDate": "2025-11-28",
-     "amount": 0.13
     }
    ]
   },
   "EFT": {
    "currency": "USD",
-   "price": 10.5,
-   "priceDate": "2026-11-27",
-   "change1y": -0.0806,
+   "price": 10.28,
+   "priceDate": "2026-12-04",
+   "change1y": -0.1014,
    "distributions": [
     {
      "exDate": "2026-11-16",
@@ -4100,9 +4056,9 @@
   },
   "EIC": {
    "currency": "USD",
-   "price": 9.25,
-   "priceDate": "2026-11-27",
-   "change1y": -0.2026,
+   "price": 9.06,
+   "priceDate": "2026-12-04",
+   "change1y": -0.1982,
    "distributions": [
     {
      "exDate": "2026-05-11",
@@ -4132,10 +4088,14 @@
   },
   "EPR": {
    "currency": "USD",
-   "price": 60.53,
-   "priceDate": "2026-11-27",
-   "change1y": 0.158,
+   "price": 61.44,
+   "priceDate": "2026-12-04",
+   "change1y": 0.1898,
    "distributions": [
+    {
+     "exDate": "2026-11-30",
+     "amount": 0.31
+    },
     {
      "exDate": "2026-10-30",
      "amount": 0.31
@@ -4179,18 +4139,14 @@
     {
      "exDate": "2025-12-31",
      "amount": 0.295
-    },
-    {
-     "exDate": "2025-11-28",
-     "amount": 0.295
     }
    ]
   },
   "EVV": {
    "currency": "USD",
-   "price": 8.4,
-   "priceDate": "2026-11-27",
-   "change1y": -0.1724,
+   "price": 8.3,
+   "priceDate": "2026-12-04",
+   "change1y": -0.17,
    "distributions": [
     {
      "exDate": "2026-11-13",
@@ -4244,9 +4200,9 @@
   },
   "FFC": {
    "currency": "USD",
-   "price": 14.71,
-   "priceDate": "2026-11-27",
-   "change1y": -0.1176,
+   "price": 14.72,
+   "priceDate": "2026-12-04",
+   "change1y": -0.1154,
    "distributions": [
     {
      "exDate": "2026-11-20",
@@ -4300,9 +4256,9 @@
   },
   "FIAT": {
    "currency": "USD",
-   "price": 20.35,
-   "priceDate": "2026-11-27",
-   "change1y": -0.1988,
+   "price": 22.39,
+   "priceDate": "2026-12-04",
+   "change1y": -0.1171,
    "distributions": [
     {
      "exDate": "2026-11-27",
@@ -4511,18 +4467,14 @@
     {
      "exDate": "2025-12-04",
      "amount": 0.399
-    },
-    {
-     "exDate": "2025-11-28",
-     "amount": 0.69
     }
    ]
   },
   "FLC": {
    "currency": "USD",
-   "price": 15.48,
-   "priceDate": "2026-11-27",
-   "change1y": -0.1093,
+   "price": 15.46,
+   "priceDate": "2026-12-04",
+   "change1y": -0.1135,
    "distributions": [
     {
      "exDate": "2026-11-20",
@@ -4576,9 +4528,9 @@
   },
   "GAIN": {
    "currency": "USD",
-   "price": 14.21,
-   "priceDate": "2026-11-27",
-   "change1y": 0.0136,
+   "price": 13.82,
+   "priceDate": "2026-12-04",
+   "change1y": -0.0086,
    "distributions": [
     {
      "exDate": "2026-11-19",
@@ -4632,9 +4584,9 @@
   },
   "GDXY": {
    "currency": "USD",
-   "price": 8.42,
-   "priceDate": "2026-11-27",
-   "change1y": -0.4885,
+   "price": 8.56,
+   "priceDate": "2026-12-04",
+   "change1y": -0.4589,
    "distributions": [
     {
      "exDate": "2026-11-27",
@@ -4843,18 +4795,14 @@
     {
      "exDate": "2025-12-04",
      "amount": 0.311
-    },
-    {
-     "exDate": "2025-11-28",
-     "amount": 0.125
     }
    ]
   },
   "GLAD": {
    "currency": "USD",
-   "price": 18.27,
-   "priceDate": "2026-11-27",
-   "change1y": -0.1394,
+   "price": 18.175,
+   "priceDate": "2026-12-04",
+   "change1y": -0.1427,
    "distributions": [
     {
      "exDate": "2026-11-19",
@@ -4912,9 +4860,9 @@
   },
   "GMEY": {
    "currency": "USD",
-   "price": 23.1385,
-   "priceDate": "2026-11-27",
-   "change1y": -0.4473,
+   "price": 21.9578,
+   "priceDate": "2026-12-04",
+   "change1y": -0.4679,
    "distributions": [
     {
      "exDate": "2026-11-27",
@@ -5123,18 +5071,14 @@
     {
      "exDate": "2025-12-04",
      "amount": 1.016
-    },
-    {
-     "exDate": "2025-11-28",
-     "amount": 0.51
     }
    ]
   },
   "GOF": {
    "currency": "USD",
-   "price": 8.66,
-   "priceDate": "2026-11-27",
-   "change1y": -0.3033,
+   "price": 8.64,
+   "priceDate": "2026-12-04",
+   "change1y": -0.2848,
    "distributions": [
     {
      "exDate": "2026-11-13",
@@ -5188,9 +5132,9 @@
   },
   "GOOD": {
    "currency": "USD",
-   "price": 9.42,
-   "priceDate": "2026-11-27",
-   "change1y": -0.1483,
+   "price": 8.98,
+   "priceDate": "2026-12-04",
+   "change1y": -0.1739,
    "distributions": [
     {
      "exDate": "2026-11-19",
@@ -5244,9 +5188,9 @@
   },
   "GOOY": {
    "currency": "USD",
-   "price": 9.3,
-   "priceDate": "2026-11-27",
-   "change1y": -0.3957,
+   "price": 9.47,
+   "priceDate": "2026-12-04",
+   "change1y": -0.3794,
    "distributions": [
     {
      "exDate": "2026-11-27",
@@ -5455,18 +5399,14 @@
     {
      "exDate": "2025-12-04",
      "amount": 0.251
-    },
-    {
-     "exDate": "2025-11-28",
-     "amount": 0.228
     }
    ]
   },
   "GPIQ": {
    "currency": "USD",
-   "price": 50.98,
-   "priceDate": "2026-11-27",
-   "change1y": -0.0441,
+   "price": 50.89,
+   "priceDate": "2026-12-04",
+   "change1y": -0.0459,
    "distributions": [
     {
      "exDate": "2026-11-02",
@@ -5511,19 +5451,19 @@
     {
      "exDate": "2026-01-02",
      "amount": 0.463
-    },
-    {
-     "exDate": "2025-12-01",
-     "amount": 0.465
     }
    ]
   },
   "GPTY": {
    "currency": "USD",
-   "price": 32.4,
-   "priceDate": "2026-11-27",
-   "change1y": -0.2681,
+   "price": 32.87,
+   "priceDate": "2026-12-04",
+   "change1y": -0.268,
    "distributions": [
+    {
+     "exDate": "2026-12-02",
+     "amount": 0.229
+    },
     {
      "exDate": "2026-11-25",
      "amount": 0.226
@@ -5731,18 +5671,14 @@
     {
      "exDate": "2025-12-10",
      "amount": 0.308
-    },
-    {
-     "exDate": "2025-12-03",
-     "amount": 0.3
     }
    ]
   },
   "GWRS": {
    "currency": "USD",
-   "price": 6.78,
-   "priceDate": "2026-11-27",
-   "change1y": -0.2089,
+   "price": 6.76,
+   "priceDate": "2026-12-04",
+   "change1y": -0.2212,
    "distributions": [
     {
      "exDate": "2026-11-16",
@@ -5796,9 +5732,9 @@
   },
   "HOOY": {
    "currency": "USD",
-   "price": 15.67,
-   "priceDate": "2026-11-27",
-   "change1y": -0.7177,
+   "price": 15.55,
+   "priceDate": "2026-12-04",
+   "change1y": -0.7193,
    "distributions": [
     {
      "exDate": "2026-11-27",
@@ -6007,18 +5943,14 @@
     {
      "exDate": "2025-12-04",
      "amount": 1.322
-    },
-    {
-     "exDate": "2025-11-28",
-     "amount": 0.738
     }
    ]
   },
   "HRZN": {
    "currency": "USD",
-   "price": 3.39,
-   "priceDate": "2026-11-27",
-   "change1y": -0.4925,
+   "price": 3.37,
+   "priceDate": "2026-12-04",
+   "change1y": -0.4963,
    "distributions": [
     {
      "exDate": "2026-11-17",
@@ -6072,9 +6004,9 @@
   },
   "JEPI": {
    "currency": "USD",
-   "price": 56.73,
-   "priceDate": "2026-11-27",
-   "change1y": -0.0204,
+   "price": 56.76,
+   "priceDate": "2026-12-04",
+   "change1y": -0.0117,
    "distributions": [
     {
      "exDate": "2026-11-02",
@@ -6119,18 +6051,14 @@
     {
      "exDate": "2025-12-31",
      "amount": 0.427
-    },
-    {
-     "exDate": "2025-12-01",
-     "amount": 0.371
     }
    ]
   },
   "JEPQ": {
    "currency": "USD",
-   "price": 53.95,
-   "priceDate": "2026-11-27",
-   "change1y": -0.0826,
+   "price": 53.73,
+   "priceDate": "2026-12-04",
+   "change1y": -0.0865,
    "distributions": [
     {
      "exDate": "2026-11-02",
@@ -6175,18 +6103,14 @@
     {
      "exDate": "2025-12-31",
      "amount": 0.576
-    },
-    {
-     "exDate": "2025-12-01",
-     "amount": 0.553
     }
    ]
   },
   "JQC": {
    "currency": "USD",
-   "price": 4.51,
-   "priceDate": "2026-11-27",
-   "change1y": -0.1139,
+   "price": 4.48,
+   "priceDate": "2026-12-04",
+   "change1y": -0.1146,
    "distributions": [
     {
      "exDate": "2026-11-13",
@@ -6240,9 +6164,9 @@
   },
   "KBWD": {
    "currency": "USD",
-   "price": 10.25,
-   "priceDate": "2026-11-27",
-   "change1y": -0.2562,
+   "price": 10.04,
+   "priceDate": "2026-12-04",
+   "change1y": -0.2798,
    "distributions": [
     {
      "exDate": "2026-11-23",
@@ -6296,9 +6220,9 @@
   },
   "LAND": {
    "currency": "USD",
-   "price": 6.65,
-   "priceDate": "2026-11-27",
-   "change1y": -0.2857,
+   "price": 6.615,
+   "priceDate": "2026-12-04",
+   "change1y": -0.2755,
    "distributions": [
     {
      "exDate": "2026-11-19",
@@ -6352,10 +6276,14 @@
   },
   "LFGY": {
    "currency": "USD",
-   "price": 12.41,
-   "priceDate": "2026-11-27",
-   "change1y": -0.5661,
+   "price": 11.91,
+   "priceDate": "2026-12-04",
+   "change1y": -0.5783,
    "distributions": [
+    {
+     "exDate": "2026-12-02",
+     "amount": 0.097
+    },
     {
      "exDate": "2026-11-25",
      "amount": 0.097
@@ -6563,18 +6491,14 @@
     {
      "exDate": "2025-12-10",
      "amount": 0.331
-    },
-    {
-     "exDate": "2025-12-03",
-     "amount": 0.35
     }
    ]
   },
   "LTC": {
    "currency": "USD",
-   "price": 43.47,
-   "priceDate": "2026-11-27",
-   "change1y": 0.1913,
+   "price": 43.32,
+   "priceDate": "2026-12-04",
+   "change1y": 0.2314,
    "distributions": [
     {
      "exDate": "2026-11-20",
@@ -6628,9 +6552,9 @@
   },
   "MAIN": {
    "currency": "USD",
-   "price": 58.12,
-   "priceDate": "2026-11-27",
-   "change1y": 0.0014,
+   "price": 58.48,
+   "priceDate": "2026-12-04",
+   "change1y": -0.037,
    "distributions": [
     {
      "exDate": "2026-11-06",
@@ -6700,9 +6624,9 @@
   },
   "MARO": {
    "currency": "USD",
-   "price": 1.72,
-   "priceDate": "2026-11-27",
-   "change1y": -0.8294,
+   "price": 1.6,
+   "priceDate": "2026-12-04",
+   "change1y": -0.8357,
    "distributions": [
     {
      "exDate": "2026-11-27",
@@ -6911,19 +6835,19 @@
     {
      "exDate": "2025-12-04",
      "amount": 0.244
-    },
-    {
-     "exDate": "2025-11-28",
-     "amount": 0.19
     }
    ]
   },
   "MINY": {
    "currency": "USD",
-   "price": 28.73,
-   "priceDate": "2026-11-27",
-   "change1y": -0.4287,
+   "price": 29.52,
+   "priceDate": "2026-12-04",
+   "change1y": -0.413,
    "distributions": [
+    {
+     "exDate": "2026-12-02",
+     "amount": 0.169
+    },
     {
      "exDate": "2026-11-25",
      "amount": 0.165
@@ -7084,9 +7008,9 @@
   },
   "MRNY": {
    "currency": "USD",
-   "price": 37.98,
-   "priceDate": "2026-11-27",
-   "change1y": 1.5152,
+   "price": 40,
+   "priceDate": "2026-12-04",
+   "change1y": 1.6195,
    "distributions": [
     {
      "exDate": "2026-11-27",
@@ -7295,18 +7219,14 @@
     {
      "exDate": "2025-12-04",
      "amount": 0.277
-    },
-    {
-     "exDate": "2025-11-28",
-     "amount": 0.23
     }
    ]
   },
   "MSFO": {
    "currency": "USD",
-   "price": 11.4034,
-   "priceDate": "2026-11-27",
-   "change1y": -0.2859,
+   "price": 10.41,
+   "priceDate": "2026-12-04",
+   "change1y": -0.3323,
    "distributions": [
     {
      "exDate": "2026-11-27",
@@ -7515,18 +7435,14 @@
     {
      "exDate": "2025-12-04",
      "amount": 0.173
-    },
-    {
-     "exDate": "2025-11-28",
-     "amount": 0.079
     }
    ]
   },
   "MSTY": {
    "currency": "USD",
-   "price": 7.98,
-   "priceDate": "2026-11-27",
-   "change1y": -0.772,
+   "price": 6.3,
+   "priceDate": "2026-12-04",
+   "change1y": -0.8203,
    "distributions": [
     {
      "exDate": "2026-11-27",
@@ -7735,18 +7651,14 @@
     {
      "exDate": "2025-12-04",
      "amount": 0.695
-    },
-    {
-     "exDate": "2025-11-28",
-     "amount": 0.675
     }
    ]
   },
   "NCV": {
    "currency": "USD",
-   "price": 13.7,
-   "priceDate": "2026-11-27",
-   "change1y": -0.1133,
+   "price": 13.89,
+   "priceDate": "2026-12-04",
+   "change1y": -0.101,
    "distributions": [
     {
      "exDate": "2026-11-12",
@@ -7800,9 +7712,9 @@
   },
   "NCZ": {
    "currency": "USD",
-   "price": 12.56,
-   "priceDate": "2026-11-27",
-   "change1y": -0.1022,
+   "price": 12.6,
+   "priceDate": "2026-12-04",
+   "change1y": -0.1019,
    "distributions": [
     {
      "exDate": "2026-11-12",
@@ -7856,9 +7768,9 @@
   },
   "NFLY": {
    "currency": "USD",
-   "price": 5.6687,
-   "priceDate": "2026-11-27",
-   "change1y": -0.5922,
+   "price": 5.47,
+   "priceDate": "2026-12-04",
+   "change1y": -0.5743,
    "distributions": [
     {
      "exDate": "2026-11-27",
@@ -8067,18 +7979,14 @@
     {
      "exDate": "2025-12-04",
      "amount": 0.179
-    },
-    {
-     "exDate": "2025-11-28",
-     "amount": 0.095
     }
    ]
   },
   "NVDY": {
    "currency": "USD",
-   "price": 8.14,
-   "priceDate": "2026-11-27",
-   "change1y": -0.4339,
+   "price": 7.56,
+   "priceDate": "2026-12-04",
+   "change1y": -0.4854,
    "distributions": [
     {
      "exDate": "2026-11-27",
@@ -8287,19 +8195,19 @@
     {
      "exDate": "2025-12-04",
      "amount": 0.165
-    },
-    {
-     "exDate": "2025-11-28",
-     "amount": 0.163
     }
    ]
   },
   "O": {
    "currency": "USD",
-   "price": 60.51,
-   "priceDate": "2026-11-27",
-   "change1y": 0.0503,
+   "price": 60.25,
+   "priceDate": "2026-12-04",
+   "change1y": 0.0303,
    "distributions": [
+    {
+     "exDate": "2026-11-30",
+     "amount": 0.274
+    },
     {
      "exDate": "2026-10-30",
      "amount": 0.272
@@ -8343,18 +8251,14 @@
     {
      "exDate": "2025-12-31",
      "amount": 0.27
-    },
-    {
-     "exDate": "2025-11-28",
-     "amount": 0.27
     }
    ]
   },
   "OARK": {
    "currency": "USD",
-   "price": 22.69,
-   "priceDate": "2026-11-27",
-   "change1y": -0.4013,
+   "price": 23.1301,
+   "priceDate": "2026-12-04",
+   "change1y": -0.3977,
    "distributions": [
     {
      "exDate": "2026-11-27",
@@ -8563,19 +8467,19 @@
     {
      "exDate": "2025-12-04",
      "amount": 0.636
-    },
-    {
-     "exDate": "2025-11-28",
-     "amount": 0.365
     }
    ]
   },
   "ORC": {
    "currency": "USD",
-   "price": 4.91,
-   "priceDate": "2026-11-27",
-   "change1y": -0.3209,
+   "price": 4.87,
+   "priceDate": "2026-12-04",
+   "change1y": -0.3374,
    "distributions": [
+    {
+     "exDate": "2026-11-30",
+     "amount": 0.1
+    },
     {
      "exDate": "2026-10-30",
      "amount": 0.1
@@ -8619,18 +8523,14 @@
     {
      "exDate": "2025-12-31",
      "amount": 0.12
-    },
-    {
-     "exDate": "2025-11-28",
-     "amount": 0.12
     }
    ]
   },
   "OXLC": {
    "currency": "USD",
-   "price": 5.02,
-   "priceDate": "2026-11-27",
-   "change1y": -0.6651,
+   "price": 5.57,
+   "priceDate": "2026-12-04",
+   "change1y": -0.6274,
    "distributions": [
     {
      "exDate": "2026-11-16",
@@ -8684,9 +8584,9 @@
   },
   "PDI": {
    "currency": "USD",
-   "price": 14.18,
-   "priceDate": "2026-11-27",
-   "change1y": -0.2153,
+   "price": 14.22,
+   "priceDate": "2026-12-04",
+   "change1y": -0.2131,
    "distributions": [
     {
      "exDate": "2026-11-13",
@@ -8740,9 +8640,9 @@
   },
   "PDO": {
    "currency": "USD",
-   "price": 11.44,
-   "priceDate": "2026-11-27",
-   "change1y": -0.1793,
+   "price": 11.6,
+   "priceDate": "2026-12-04",
+   "change1y": -0.1679,
    "distributions": [
     {
      "exDate": "2026-11-13",
@@ -8796,9 +8696,9 @@
   },
   "PDT": {
    "currency": "USD",
-   "price": 11.96,
-   "priceDate": "2026-11-27",
-   "change1y": -0.0884,
+   "price": 11.84,
+   "priceDate": "2026-12-04",
+   "change1y": -0.0757,
    "distributions": [
     {
      "exDate": "2026-11-12",
@@ -8852,9 +8752,9 @@
   },
   "PECO": {
    "currency": "USD",
-   "price": 41.24,
-   "priceDate": "2026-11-27",
-   "change1y": 0.1617,
+   "price": 40.34,
+   "priceDate": "2026-12-04",
+   "change1y": 0.1565,
    "distributions": [
     {
      "exDate": "2026-11-16",
@@ -8908,9 +8808,9 @@
   },
   "PEY": {
    "currency": "USD",
-   "price": 24.514,
-   "priceDate": "2026-11-27",
-   "change1y": 0.1923,
+   "price": 24.36,
+   "priceDate": "2026-12-04",
+   "change1y": 0.1947,
    "distributions": [
     {
      "exDate": "2026-11-23",
@@ -8964,9 +8864,9 @@
   },
   "PFD": {
    "currency": "USD",
-   "price": 10.41,
-   "priceDate": "2026-11-27",
-   "change1y": -0.1215,
+   "price": 10.47,
+   "priceDate": "2026-12-04",
+   "change1y": -0.1142,
    "distributions": [
     {
      "exDate": "2026-11-20",
@@ -9020,9 +8920,9 @@
   },
   "PFF": {
    "currency": "USD",
-   "price": 27.52,
-   "priceDate": "2026-11-27",
-   "change1y": -0.1108,
+   "price": 27.53,
+   "priceDate": "2026-12-04",
+   "change1y": -0.1082,
    "distributions": [
     {
      "exDate": "2026-11-02",
@@ -9067,18 +8967,14 @@
     {
      "exDate": "2025-12-19",
      "amount": 0.066
-    },
-    {
-     "exDate": "2025-12-01",
-     "amount": 0.176
     }
    ]
   },
   "PFFA": {
    "currency": "USD",
-   "price": 17.38,
-   "priceDate": "2026-11-27",
-   "change1y": -0.1901,
+   "price": 17.49,
+   "priceDate": "2026-12-04",
+   "change1y": -0.1895,
    "distributions": [
     {
      "exDate": "2026-11-20",
@@ -9132,9 +9028,9 @@
   },
   "PFLT": {
    "currency": "USD",
-   "price": 6.58,
-   "priceDate": "2026-11-27",
-   "change1y": -0.2824,
+   "price": 6.55,
+   "priceDate": "2026-12-04",
+   "change1y": -0.312,
    "distributions": [
     {
      "exDate": "2026-11-13",
@@ -9188,9 +9084,9 @@
   },
   "PFO": {
    "currency": "USD",
-   "price": 8.49,
-   "priceDate": "2026-11-27",
-   "change1y": -0.1101,
+   "price": 8.48,
+   "priceDate": "2026-12-04",
+   "change1y": -0.0969,
    "distributions": [
     {
      "exDate": "2026-11-20",
@@ -9244,9 +9140,9 @@
   },
   "PLTY": {
    "currency": "USD",
-   "price": 30.1,
-   "priceDate": "2026-11-27",
-   "change1y": -0.4369,
+   "price": 30.56,
+   "priceDate": "2026-12-04",
+   "change1y": -0.4449,
    "distributions": [
     {
      "exDate": "2026-11-27",
@@ -9455,18 +9351,14 @@
     {
      "exDate": "2025-12-04",
      "amount": 1.302
-    },
-    {
-     "exDate": "2025-11-28",
-     "amount": 0.592
     }
    ]
   },
   "PNNT": {
    "currency": "USD",
-   "price": 2.95,
-   "priceDate": "2026-11-27",
-   "change1y": -0.514,
+   "price": 2.9,
+   "priceDate": "2026-12-04",
+   "change1y": -0.5034,
    "distributions": [
     {
      "exDate": "2026-11-13",
@@ -9520,9 +9412,9 @@
   },
   "PSEC": {
    "currency": "USD",
-   "price": 1.4,
-   "priceDate": "2026-11-27",
-   "change1y": -0.4697,
+   "price": 1.24,
+   "priceDate": "2026-12-04",
+   "change1y": -0.5356,
    "distributions": [
     {
      "exDate": "2026-11-25",
@@ -9576,9 +9468,9 @@
   },
   "PTY": {
    "currency": "USD",
-   "price": 10.6,
-   "priceDate": "2026-11-27",
-   "change1y": -0.203,
+   "price": 10.52,
+   "priceDate": "2026-12-04",
+   "change1y": -0.1994,
    "distributions": [
     {
      "exDate": "2026-11-13",
@@ -9632,10 +9524,14 @@
   },
   "PVL": {
    "currency": "USD",
-   "price": 1.87,
-   "priceDate": "2026-11-27",
-   "change1y": 0.0389,
+   "price": 1.9,
+   "priceDate": "2026-12-04",
+   "change1y": 0.016,
    "distributions": [
+    {
+     "exDate": "2026-11-30",
+     "amount": 0.01
+    },
     {
      "exDate": "2026-10-30",
      "amount": 0.015
@@ -9679,18 +9575,14 @@
     {
      "exDate": "2025-12-31",
      "amount": 0.023
-    },
-    {
-     "exDate": "2025-11-28",
-     "amount": 0.029
     }
    ]
   },
   "PYPY": {
    "currency": "USD",
-   "price": 25.2151,
-   "priceDate": "2026-11-27",
-   "change1y": -0.4276,
+   "price": 24.6583,
+   "priceDate": "2026-12-04",
+   "change1y": -0.4318,
    "distributions": [
     {
      "exDate": "2026-11-27",
@@ -9899,18 +9791,14 @@
     {
      "exDate": "2025-12-04",
      "amount": 0.63
-    },
-    {
-     "exDate": "2025-11-28",
-     "amount": 0.355
     }
    ]
   },
   "QDTE": {
    "currency": "USD",
-   "price": 25.42,
-   "priceDate": "2026-11-27",
-   "change1y": -0.2743,
+   "price": 25.53,
+   "priceDate": "2026-12-04",
+   "change1y": -0.2733,
    "distributions": [
     {
      "exDate": "2026-11-25",
@@ -10124,10 +10012,14 @@
   },
   "QDTY": {
    "currency": "USD",
-   "price": 33.0215,
-   "priceDate": "2026-11-27",
-   "change1y": -0.2548,
+   "price": 32.892,
+   "priceDate": "2026-12-04",
+   "change1y": -0.2612,
    "distributions": [
+    {
+     "exDate": "2026-12-02",
+     "amount": 0.218
+    },
     {
      "exDate": "2026-11-25",
      "amount": 0.22
@@ -10335,18 +10227,14 @@
     {
      "exDate": "2025-12-10",
      "amount": 0.347
-    },
-    {
-     "exDate": "2025-12-03",
-     "amount": 0.28
     }
    ]
   },
   "QQQI": {
    "currency": "USD",
-   "price": 48.59,
-   "priceDate": "2026-11-27",
-   "change1y": -0.1071,
+   "price": 49,
+   "priceDate": "2026-12-04",
+   "change1y": -0.1078,
    "distributions": [
     {
      "exDate": "2026-11-18",
@@ -10400,9 +10288,9 @@
   },
   "QYLD": {
    "currency": "USD",
-   "price": 16.51,
-   "priceDate": "2026-11-27",
-   "change1y": -0.055,
+   "price": 16.64,
+   "priceDate": "2026-12-04",
+   "change1y": -0.0513,
    "distributions": [
     {
      "exDate": "2026-11-23",
@@ -10456,9 +10344,9 @@
   },
   "RBLY": {
    "currency": "USD",
-   "price": 9.7236,
-   "priceDate": "2026-11-27",
-   "change1y": -0.7201,
+   "price": 9.962,
+   "priceDate": "2026-12-04",
+   "change1y": -0.7112,
    "distributions": [
     {
      "exDate": "2026-11-27",
@@ -10667,18 +10555,14 @@
     {
      "exDate": "2025-12-04",
      "amount": 0.705
-    },
-    {
-     "exDate": "2025-11-28",
-     "amount": 0.394
     }
    ]
   },
   "RDTE": {
    "currency": "USD",
-   "price": 24.724,
-   "priceDate": "2026-11-27",
-   "change1y": -0.2188,
+   "price": 24.88,
+   "priceDate": "2026-12-04",
+   "change1y": -0.2112,
    "distributions": [
     {
      "exDate": "2026-11-25",
@@ -10892,9 +10776,9 @@
   },
   "RDYY": {
    "currency": "USD",
-   "price": 8.7765,
-   "priceDate": "2026-11-27",
-   "change1y": -0.7717,
+   "price": 8.889,
+   "priceDate": "2026-12-04",
+   "change1y": -0.7775,
    "distributions": [
     {
      "exDate": "2026-11-27",
@@ -11103,18 +10987,14 @@
     {
      "exDate": "2025-12-04",
      "amount": 0.96
-    },
-    {
-     "exDate": "2025-11-28",
-     "amount": 0.58
     }
    ]
   },
   "RQI": {
    "currency": "USD",
-   "price": 11.64,
-   "priceDate": "2026-11-27",
-   "change1y": -0.0308,
+   "price": 11.8,
+   "priceDate": "2026-12-04",
+   "change1y": 0.0068,
    "distributions": [
     {
      "exDate": "2026-11-10",
@@ -11172,9 +11052,9 @@
   },
   "RYLD": {
    "currency": "USD",
-   "price": 14.92,
-   "priceDate": "2026-11-27",
-   "change1y": -0.0274,
+   "price": 15.01,
+   "priceDate": "2026-12-04",
+   "change1y": -0.0241,
    "distributions": [
     {
      "exDate": "2026-11-23",
@@ -11228,9 +11108,9 @@
   },
   "SLG": {
    "currency": "USD",
-   "price": 48.83,
-   "priceDate": "2026-11-27",
-   "change1y": 0.0361,
+   "price": 48.25,
+   "priceDate": "2026-12-04",
+   "change1y": 0.1329,
    "distributions": [
     {
      "exDate": "2026-09-30",
@@ -11243,19 +11123,19 @@
     {
      "exDate": "2026-03-31",
      "amount": 0.618
-    },
-    {
-     "exDate": "2025-11-28",
-     "amount": 0.258
     }
    ]
   },
   "SLTY": {
    "currency": "USD",
-   "price": 17.79,
-   "priceDate": "2026-11-27",
-   "change1y": -0.5087,
+   "price": 17.863,
+   "priceDate": "2026-12-04",
+   "change1y": -0.4893,
    "distributions": [
+    {
+     "exDate": "2026-12-02",
+     "amount": 0.192
+    },
     {
      "exDate": "2026-11-25",
      "amount": 0.194
@@ -11467,18 +11347,14 @@
     {
      "exDate": "2025-12-10",
      "amount": 0.474
-    },
-    {
-     "exDate": "2025-12-03",
-     "amount": 0.427
     }
    ]
   },
   "SMCY": {
    "currency": "USD",
-   "price": 2.96,
-   "priceDate": "2026-11-27",
-   "change1y": -0.6887,
+   "price": 3.03,
+   "priceDate": "2026-12-04",
+   "change1y": -0.6834,
    "distributions": [
     {
      "exDate": "2026-11-27",
@@ -11687,18 +11563,14 @@
     {
      "exDate": "2025-12-04",
      "amount": 0.214
-    },
-    {
-     "exDate": "2025-11-28",
-     "amount": 0.162
     }
    ]
   },
   "SNOY": {
    "currency": "USD",
-   "price": 8.35,
-   "priceDate": "2026-11-27",
-   "change1y": -0.4061,
+   "price": 8.56,
+   "priceDate": "2026-12-04",
+   "change1y": -0.3364,
    "distributions": [
     {
      "exDate": "2026-11-27",
@@ -11907,18 +11779,14 @@
     {
      "exDate": "2025-12-04",
      "amount": 0.27
-    },
-    {
-     "exDate": "2025-11-28",
-     "amount": 0.145
     }
    ]
   },
   "SPHD": {
    "currency": "USD",
-   "price": 52.73,
-   "priceDate": "2026-11-27",
-   "change1y": 0.0839,
+   "price": 52.58,
+   "priceDate": "2026-12-04",
+   "change1y": 0.0991,
    "distributions": [
     {
      "exDate": "2026-11-23",
@@ -11972,9 +11840,9 @@
   },
   "SPYI": {
    "currency": "USD",
-   "price": 50.42,
-   "priceDate": "2026-11-27",
-   "change1y": -0.0427,
+   "price": 50.54,
+   "priceDate": "2026-12-04",
+   "change1y": -0.0444,
    "distributions": [
     {
      "exDate": "2026-11-18",
@@ -12028,9 +11896,9 @@
   },
   "SRET": {
    "currency": "USD",
-   "price": 19.992,
-   "priceDate": "2026-11-27",
-   "change1y": -0.0944,
+   "price": 19.685,
+   "priceDate": "2026-12-04",
+   "change1y": -0.0939,
    "distributions": [
     {
      "exDate": "2026-11-04",
@@ -12075,18 +11943,14 @@
     {
      "exDate": "2025-12-30",
      "amount": 0.145
-    },
-    {
-     "exDate": "2025-12-03",
-     "amount": 0.145
     }
    ]
   },
   "STAG": {
    "currency": "USD",
-   "price": 37.68,
-   "priceDate": "2026-11-27",
-   "change1y": -0.0407,
+   "price": 37.26,
+   "priceDate": "2026-12-04",
+   "change1y": -0.0394,
    "distributions": [
     {
      "exDate": "2026-09-30",
@@ -12103,18 +11967,14 @@
     {
      "exDate": "2025-12-31",
      "amount": 0.124
-    },
-    {
-     "exDate": "2025-11-28",
-     "amount": 0.124
     }
    ]
   },
   "SVOL": {
    "currency": "USD",
-   "price": 13.5,
-   "priceDate": "2026-11-27",
-   "change1y": -0.2255,
+   "price": 13.76,
+   "priceDate": "2026-12-04",
+   "change1y": -0.2155,
    "distributions": [
     {
      "exDate": "2026-11-24",
@@ -12168,10 +12028,14 @@
   },
   "TLTW": {
    "currency": "USD",
-   "price": 21,
-   "priceDate": "2026-11-27",
-   "change1y": -0.1071,
+   "price": 20.69,
+   "priceDate": "2026-12-04",
+   "change1y": -0.0997,
    "distributions": [
+    {
+     "exDate": "2026-12-02",
+     "amount": 0.19
+    },
     {
      "exDate": "2026-11-03",
      "amount": 0.254
@@ -12215,18 +12079,14 @@
     {
      "exDate": "2025-12-23",
      "amount": 0.187
-    },
-    {
-     "exDate": "2025-12-02",
-     "amount": 0.188
     }
    ]
   },
   "TRIN": {
    "currency": "USD",
-   "price": 17.47,
-   "priceDate": "2026-11-27",
-   "change1y": 0.1796,
+   "price": 17.18,
+   "priceDate": "2026-12-04",
+   "change1y": 0.1515,
    "distributions": [
     {
      "exDate": "2026-11-13",
@@ -12280,9 +12140,9 @@
   },
   "TSLY": {
    "currency": "USD",
-   "price": 21.19,
-   "priceDate": "2026-11-27",
-   "change1y": -0.4503,
+   "price": 21.36,
+   "priceDate": "2026-12-04",
+   "change1y": -0.4554,
    "distributions": [
     {
      "exDate": "2026-11-27",
@@ -12491,18 +12351,14 @@
     {
      "exDate": "2025-12-04",
      "amount": 0.935
-    },
-    {
-     "exDate": "2025-11-28",
-     "amount": 0.48
     }
    ]
   },
   "UDR": {
    "currency": "USD",
-   "price": 36.77,
-   "priceDate": "2026-11-27",
-   "change1y": 0.0096,
+   "price": 37.37,
+   "priceDate": "2026-12-04",
+   "change1y": 0.0616,
    "distributions": [
     {
      "exDate": "2026-11-16",
@@ -12536,10 +12392,14 @@
   },
   "ULTY": {
    "currency": "USD",
-   "price": 19.19,
-   "priceDate": "2026-11-27",
-   "change1y": -0.5238,
+   "price": 19.07,
+   "priceDate": "2026-12-04",
+   "change1y": -0.523,
    "distributions": [
+    {
+     "exDate": "2026-12-02",
+     "amount": 0.227
+    },
     {
      "exDate": "2026-11-25",
      "amount": 0.224
@@ -12747,18 +12607,14 @@
     {
      "exDate": "2025-12-10",
      "amount": 0.546
-    },
-    {
-     "exDate": "2025-12-03",
-     "amount": 0.588
     }
    ]
   },
   "UTG": {
    "currency": "USD",
-   "price": 31.73,
-   "priceDate": "2026-11-27",
-   "change1y": -0.1765,
+   "price": 32.73,
+   "priceDate": "2026-12-04",
+   "change1y": -0.1295,
    "distributions": [
     {
      "exDate": "2026-11-17",
@@ -12812,9 +12668,9 @@
   },
   "WNTR": {
    "currency": "USD",
-   "price": 21.2,
-   "priceDate": "2026-11-27",
-   "change1y": -0.4273,
+   "price": 24.55,
+   "priceDate": "2026-12-04",
+   "change1y": -0.3254,
    "distributions": [
     {
      "exDate": "2026-11-27",
@@ -13023,18 +12879,14 @@
     {
      "exDate": "2025-12-04",
      "amount": 0.644
-    },
-    {
-     "exDate": "2025-11-28",
-     "amount": 0.926
     }
    ]
   },
   "XDTE": {
    "currency": "USD",
-   "price": 36.11,
-   "priceDate": "2026-11-27",
-   "change1y": -0.1731,
+   "price": 36.18,
+   "priceDate": "2026-12-04",
+   "change1y": -0.1704,
    "distributions": [
     {
      "exDate": "2026-11-25",
@@ -13248,9 +13100,9 @@
   },
   "XOMO": {
    "currency": "USD",
-   "price": 10.03,
-   "priceDate": "2026-11-27",
-   "change1y": -0.1324,
+   "price": 10.18,
+   "priceDate": "2026-12-04",
+   "change1y": -0.1209,
    "distributions": [
     {
      "exDate": "2026-11-27",
@@ -13459,18 +13311,14 @@
     {
      "exDate": "2025-12-04",
      "amount": 0.047
-    },
-    {
-     "exDate": "2025-11-28",
-     "amount": 0.05
     }
    ]
   },
   "XYLD": {
    "currency": "USD",
-   "price": 38.83,
-   "priceDate": "2026-11-27",
-   "change1y": -0.0367,
+   "price": 39.01,
+   "priceDate": "2026-12-04",
+   "change1y": -0.0354,
    "distributions": [
     {
      "exDate": "2026-11-23",
@@ -13524,9 +13372,9 @@
   },
   "YBIT": {
    "currency": "USD",
-   "price": 14.4966,
-   "priceDate": "2026-11-27",
-   "change1y": -0.5968,
+   "price": 11.81,
+   "priceDate": "2026-12-04",
+   "change1y": -0.6633,
    "distributions": [
     {
      "exDate": "2026-11-27",
@@ -13735,19 +13583,19 @@
     {
      "exDate": "2025-12-04",
      "amount": 0.694
-    },
-    {
-     "exDate": "2025-11-28",
-     "amount": 0.35
     }
    ]
   },
   "YMAG": {
    "currency": "USD",
-   "price": 9.95,
-   "priceDate": "2026-11-27",
-   "change1y": -0.3204,
+   "price": 9.71,
+   "priceDate": "2026-12-04",
+   "change1y": -0.3399,
    "distributions": [
+    {
+     "exDate": "2026-12-02",
+     "amount": 0.064
+    },
     {
      "exDate": "2026-11-25",
      "amount": 0.065
@@ -13955,19 +13803,19 @@
     {
      "exDate": "2025-12-10",
      "amount": 0.128
-    },
-    {
-     "exDate": "2025-12-03",
-     "amount": 0.097
     }
    ]
   },
   "YMAX": {
    "currency": "USD",
-   "price": 6.26,
-   "priceDate": "2026-11-27",
-   "change1y": -0.4144,
+   "price": 6.44,
+   "priceDate": "2026-12-04",
+   "change1y": -0.3981,
    "distributions": [
+    {
+     "exDate": "2026-12-02",
+     "amount": 0.049
+    },
     {
      "exDate": "2026-11-25",
      "amount": 0.048
@@ -14175,18 +14023,14 @@
     {
      "exDate": "2025-12-10",
      "amount": 0.114
-    },
-    {
-     "exDate": "2025-12-03",
-     "amount": 0.096
     }
    ]
   },
   "YQQQ": {
    "currency": "USD",
    "price": 9.64,
-   "priceDate": "2026-11-27",
-   "change1y": -0.2052,
+   "priceDate": "2026-12-04",
+   "change1y": -0.1967,
    "distributions": [
     {
      "exDate": "2026-11-27",
@@ -14395,10 +14239,6 @@
     {
      "exDate": "2025-12-04",
      "amount": 0.057
-    },
-    {
-     "exDate": "2025-11-28",
-     "amount": 0.114
     }
    ]
   }
