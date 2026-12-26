@@ -1,528 +1,528 @@
 {
- "updatedAt": "2026-12-19",
+ "updatedAt": "2026-12-26",
  "source": "Yahoo Finance",
  "tickers": {
   "105560": {
    "currency": "KRW",
-   "price": 137500,
-   "yield": 0.03687,
-   "divGrowth": 0.1144,
-   "priceGrowth": 0.1138,
+   "price": 143500,
+   "yield": 0.03533,
+   "divGrowth": 0.1142,
+   "priceGrowth": 0.1184,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "316140": {
    "currency": "KRW",
-   "price": 28950,
-   "yield": 0.04905,
-   "divGrowth": 0.1096,
-   "priceGrowth": 0.1001,
+   "price": 30200,
+   "yield": 0.04702,
+   "divGrowth": 0.1093,
+   "priceGrowth": 0.1059,
    "years": 7.8,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "402970": {
    "currency": "KRW",
-   "price": 14600,
-   "yield": 0.03014,
-   "divGrowth": 0.1763,
-   "priceGrowth": 0.0757,
+   "price": 14925,
+   "yield": 0.02948,
+   "divGrowth": 0.1756,
+   "priceGrowth": 0.0801,
    "years": 5.1,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "458730": {
    "currency": "KRW",
-   "price": 14405,
-   "yield": 0.02992,
-   "divGrowth": 0.0546,
-   "priceGrowth": 0.1023,
+   "price": 14710,
+   "yield": 0.0293,
+   "divGrowth": 0.0542,
+   "priceGrowth": 0.1085,
    "years": 3.5,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "000270": {
    "currency": "KRW",
-   "price": 96300,
-   "yield": 0.07061,
-   "divGrowth": 0.2697,
-   "priceGrowth": 0.1026,
+   "price": 111500,
+   "yield": 0.06099,
+   "divGrowth": 0.2692,
+   "priceGrowth": 0.1187,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "005380": {
    "currency": "KRW",
-   "price": 272500,
-   "yield": 0.0367,
-   "divGrowth": 0.1077,
-   "priceGrowth": 0.0695,
+   "price": 326500,
+   "yield": 0.03063,
+   "divGrowth": 0.1074,
+   "priceGrowth": 0.089,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "005930": {
    "currency": "KRW",
-   "price": 178100,
-   "yield": 0.0332,
-   "divGrowth": 0.2416,
-   "priceGrowth": 0.1633,
+   "price": 183700,
+   "yield": 0.03219,
+   "divGrowth": 0.2411,
+   "priceGrowth": 0.1666,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "017670": {
    "currency": "KRW",
-   "price": 72500,
-   "yield": 0.03434,
-   "divGrowth": -0.0307,
-   "priceGrowth": 0.0375,
+   "price": 76000,
+   "yield": 0.03276,
+   "divGrowth": -0.0306,
+   "priceGrowth": 0.0424,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "030200": {
    "currency": "KRW",
-   "price": 45850,
-   "yield": 0.05234,
-   "divGrowth": 0.1026,
-   "priceGrowth": 0.0456,
+   "price": 47650,
+   "yield": 0.05037,
+   "divGrowth": 0.1024,
+   "priceGrowth": 0.0496,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "033780": {
    "currency": "KRW",
-   "price": 161400,
-   "yield": 0.04089,
-   "divGrowth": 0.0575,
-   "priceGrowth": 0.0487,
+   "price": 159200,
+   "yield": 0.04146,
+   "divGrowth": 0.0574,
+   "priceGrowth": 0.0472,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "055550": {
    "currency": "KRW",
-   "price": 82600,
-   "yield": 0.03753,
-   "divGrowth": 0.0885,
-   "priceGrowth": 0.0608,
+   "price": 86000,
+   "yield": 0.03605,
+   "divGrowth": 0.0883,
+   "priceGrowth": 0.0649,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "086790": {
    "currency": "KRW",
-   "price": 109600,
-   "yield": 0.04408,
-   "divGrowth": 0.1352,
-   "priceGrowth": 0.1232,
+   "price": 113600,
+   "yield": 0.04253,
+   "divGrowth": 0.135,
+   "priceGrowth": 0.127,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "088980": {
    "currency": "KRW",
-   "price": 9500,
-   "yield": 0.07684,
-   "divGrowth": 0.0342,
-   "priceGrowth": 0.0166,
+   "price": 9660,
+   "yield": 0.07557,
+   "divGrowth": 0.0341,
+   "priceGrowth": 0.0183,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "AAPL": {
    "currency": "USD",
-   "price": 337.76,
-   "yield": 0.00317,
-   "divGrowth": 0.0637,
-   "priceGrowth": 0.2737,
+   "price": 345.67,
+   "yield": 0.0031,
+   "divGrowth": 0.0636,
+   "priceGrowth": 0.2761,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "ABBV": {
    "currency": "USD",
-   "price": 285.17,
-   "yield": 0.02427,
-   "divGrowth": 0.1173,
-   "priceGrowth": 0.1672,
+   "price": 292.62,
+   "yield": 0.02365,
+   "divGrowth": 0.1171,
+   "priceGrowth": 0.17,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "ADC": {
    "currency": "USD",
-   "price": 71.32,
-   "yield": 0.04476,
-   "divGrowth": 0.0521,
-   "priceGrowth": 0.043,
+   "price": 74.06,
+   "yield": 0.0431,
+   "divGrowth": 0.052,
+   "priceGrowth": 0.0468,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "ARCC": {
    "currency": "USD",
-   "price": 17.92,
-   "yield": 0.10714,
+   "price": 18.29,
+   "yield": 0.10498,
    "divGrowth": 0.0264,
-   "priceGrowth": 0.0059,
+   "priceGrowth": 0.008,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "AVGO": {
    "currency": "USD",
-   "price": 391.05,
-   "yield": 0.00665,
-   "divGrowth": 0.2072,
-   "priceGrowth": 0.3481,
+   "price": 398.38,
+   "yield": 0.0067,
+   "divGrowth": 0.2103,
+   "priceGrowth": 0.35,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "BAC": {
    "currency": "USD",
-   "price": 46.56,
-   "yield": 0.02577,
-   "divGrowth": 0.1336,
-   "priceGrowth": 0.0751,
+   "price": 47.45,
+   "yield": 0.02529,
+   "divGrowth": 0.1334,
+   "priceGrowth": 0.077,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "COST": {
    "currency": "USD",
-   "price": 1041.02,
-   "yield": 0.0343,
-   "divGrowth": 0.167,
-   "priceGrowth": 0.2039,
+   "price": 1051.81,
+   "yield": 0.03395,
+   "divGrowth": 0.1666,
+   "priceGrowth": 0.2048,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "CSCO": {
    "currency": "USD",
-   "price": 130.97,
-   "yield": 0.01275,
+   "price": 133.23,
+   "yield": 0.01253,
    "divGrowth": 0.0445,
-   "priceGrowth": 0.1567,
+   "priceGrowth": 0.1584,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "CVX": {
    "currency": "USD",
-   "price": 200.57,
-   "yield": 0.0355,
-   "divGrowth": 0.0573,
-   "priceGrowth": 0.0609,
+   "price": 209.73,
+   "yield": 0.03395,
+   "divGrowth": 0.0572,
+   "priceGrowth": 0.0655,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "DGRO": {
    "currency": "USD",
-   "price": 77.89,
-   "yield": 0.02023,
-   "divGrowth": 0.0937,
-   "priceGrowth": 0.1034,
+   "price": 79.43,
+   "yield": 0.01984,
+   "divGrowth": 0.0936,
+   "priceGrowth": 0.1054,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "DIVO": {
    "currency": "USD",
-   "price": 44.54,
-   "yield": 0.0672,
-   "divGrowth": 0.117,
-   "priceGrowth": 0.0582,
+   "price": 45.5,
+   "yield": 0.06578,
+   "divGrowth": 0.1168,
+   "priceGrowth": 0.0604,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "GS": {
    "currency": "USD",
-   "price": 822.92,
-   "yield": 0.02309,
-   "divGrowth": 0.2334,
-   "priceGrowth": 0.1368,
+   "price": 819.19,
+   "yield": 0.02319,
+   "divGrowth": 0.2329,
+   "priceGrowth": 0.1361,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "HD": {
    "currency": "USD",
-   "price": 332.2,
-   "yield": 0.02806,
-   "divGrowth": 0.1134,
-   "priceGrowth": 0.0925,
+   "price": 332.4,
+   "yield": 0.02804,
+   "divGrowth": 0.1131,
+   "priceGrowth": 0.0924,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "HDV": {
    "currency": "USD",
-   "price": 29.6,
-   "yield": 0.0308,
-   "divGrowth": 0.0498,
-   "priceGrowth": 0.0615,
+   "price": 30.38,
+   "yield": 0.03001,
+   "divGrowth": 0.0497,
+   "priceGrowth": 0.0642,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "IBM": {
    "currency": "USD",
-   "price": 276.58,
-   "yield": 0.02441,
+   "price": 284.53,
+   "yield": 0.02372,
    "divGrowth": 0.0202,
-   "priceGrowth": 0.052,
+   "priceGrowth": 0.055,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "JEPI": {
    "currency": "USD",
-   "price": 56.24,
-   "yield": 0.08183,
+   "price": 57.06,
+   "yield": 0.08065,
    "divGrowth": 0.0026,
-   "priceGrowth": 0.0152,
-   "years": 6.5,
-   "asOf": "2026-12-18"
+   "priceGrowth": 0.0174,
+   "years": 6.6,
+   "asOf": "2026-12-24"
   },
   "JEPQ": {
    "currency": "USD",
-   "price": 55.09,
-   "yield": 0.12774,
-   "divGrowth": 0.0631,
-   "priceGrowth": 0.0416,
-   "years": 4.5,
-   "asOf": "2026-12-18"
+   "price": 55.57,
+   "yield": 0.12663,
+   "divGrowth": 0.0628,
+   "priceGrowth": 0.0435,
+   "years": 4.6,
+   "asOf": "2026-12-24"
   },
   "JNJ": {
    "currency": "USD",
-   "price": 254.11,
-   "yield": 0.02094,
-   "divGrowth": 0.054,
-   "priceGrowth": 0.0845,
+   "price": 257.76,
+   "yield": 0.02064,
+   "divGrowth": 0.0539,
+   "priceGrowth": 0.0859,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "JPM": {
    "currency": "USD",
-   "price": 304.23,
-   "yield": 0.02021,
-   "divGrowth": 0.131,
-   "priceGrowth": 0.137,
+   "price": 311.5,
+   "yield": 0.01974,
+   "divGrowth": 0.1308,
+   "priceGrowth": 0.1395,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "KO": {
    "currency": "USD",
-   "price": 93.38,
-   "yield": 0.0227,
-   "divGrowth": 0.0409,
-   "priceGrowth": 0.0846,
+   "price": 94.07,
+   "yield": 0.02254,
+   "divGrowth": 0.0408,
+   "priceGrowth": 0.0853,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "LOW": {
    "currency": "USD",
-   "price": 218.2,
-   "yield": 0.02246,
-   "divGrowth": 0.1395,
-   "priceGrowth": 0.1161,
+   "price": 219.4,
+   "yield": 0.02233,
+   "divGrowth": 0.1393,
+   "priceGrowth": 0.1165,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "MAIN": {
    "currency": "USD",
-   "price": 57.45,
-   "yield": 0.00522,
-   "divGrowth": -0.2203,
-   "priceGrowth": 0.0498,
+   "price": 59.56,
+   "yield": 0.00504,
+   "divGrowth": -0.2199,
+   "priceGrowth": 0.0536,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "MCD": {
    "currency": "USD",
-   "price": 282.6,
-   "yield": 0.02657,
-   "divGrowth": 0.078,
-   "priceGrowth": 0.0875,
+   "price": 287.03,
+   "yield": 0.02616,
+   "divGrowth": 0.0779,
+   "priceGrowth": 0.089,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "MO": {
    "currency": "USD",
-   "price": 76.39,
-   "yield": 0.05616,
-   "divGrowth": 0.0602,
-   "priceGrowth": 0.0071,
+   "price": 77.42,
+   "yield": 0.05541,
+   "divGrowth": 0.0601,
+   "priceGrowth": 0.0085,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "MRK": {
    "currency": "USD",
-   "price": 136.02,
-   "yield": 0.02522,
-   "divGrowth": 0.0744,
-   "priceGrowth": 0.0872,
+   "price": 138.86,
+   "yield": 0.0247,
+   "divGrowth": 0.0742,
+   "priceGrowth": 0.0893,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "MS": {
    "currency": "USD",
-   "price": 168.21,
-   "yield": 0.02556,
-   "divGrowth": 0.1907,
-   "priceGrowth": 0.1481,
+   "price": 168.66,
+   "yield": 0.0255,
+   "divGrowth": 0.1903,
+   "priceGrowth": 0.1482,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "MSFT": {
    "currency": "USD",
-   "price": 452.15,
-   "yield": 0.00821,
-   "divGrowth": 0.0992,
-   "priceGrowth": 0.2156,
+   "price": 466.63,
+   "yield": 0.00795,
+   "divGrowth": 0.099,
+   "priceGrowth": 0.2191,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "NOBL": {
    "currency": "USD",
-   "price": 58.29,
-   "yield": 0.02013,
-   "divGrowth": 0.0867,
-   "priceGrowth": 0.0798,
+   "price": 58.83,
+   "yield": 0.02726,
+   "divGrowth": 0.125,
+   "priceGrowth": 0.0806,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "O": {
    "currency": "USD",
-   "price": 58.14,
-   "yield": 0.05597,
+   "price": 59.93,
+   "yield": 0.0543,
    "divGrowth": 0.0316,
-   "priceGrowth": 0.0006,
+   "priceGrowth": 0.0037,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "PEP": {
    "currency": "USD",
-   "price": 139.37,
-   "yield": 0.04207,
-   "divGrowth": 0.0711,
-   "priceGrowth": 0.03,
+   "price": 141.93,
+   "yield": 0.04131,
+   "divGrowth": 0.071,
+   "priceGrowth": 0.0319,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "PFE": {
    "currency": "USD",
-   "price": 25.79,
-   "yield": 0.06669,
-   "divGrowth": 0.0396,
-   "priceGrowth": -0.0154,
+   "price": 26.71,
+   "yield": 0.0644,
+   "divGrowth": 0.0395,
+   "priceGrowth": -0.0119,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "PG": {
    "currency": "USD",
-   "price": 174.28,
-   "yield": 0.02481,
-   "divGrowth": 0.0522,
-   "priceGrowth": 0.0715,
+   "price": 176.49,
+   "yield": 0.0245,
+   "divGrowth": 0.0521,
+   "priceGrowth": 0.0727,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "PLD": {
    "currency": "USD",
-   "price": 128.86,
-   "yield": 0.03321,
-   "divGrowth": 0.1042,
-   "priceGrowth": 0.1023,
+   "price": 133.04,
+   "yield": 0.03217,
+   "divGrowth": 0.104,
+   "priceGrowth": 0.1056,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "PM": {
    "currency": "USD",
-   "price": 180.94,
-   "yield": 0.03322,
-   "divGrowth": 0.0402,
-   "priceGrowth": 0.0655,
+   "price": 184.37,
+   "yield": 0.04128,
+   "divGrowth": 0.0679,
+   "priceGrowth": 0.0674,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "SBUX": {
    "currency": "USD",
-   "price": 104.88,
-   "yield": 0.02374,
-   "divGrowth": 0.1011,
-   "priceGrowth": 0.0665,
+   "price": 106.66,
+   "yield": 0.02335,
+   "divGrowth": 0.101,
+   "priceGrowth": 0.0682,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "SCHD": {
    "currency": "USD",
-   "price": 34.19,
-   "yield": 0.03092,
-   "divGrowth": 0.1003,
-   "priceGrowth": 0.0903,
+   "price": 34.82,
+   "yield": 0.03036,
+   "divGrowth": 0.1001,
+   "priceGrowth": 0.0921,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "SPYD": {
    "currency": "USD",
-   "price": 47.4,
-   "yield": 0.04346,
-   "divGrowth": 0.0193,
-   "priceGrowth": 0.0306,
+   "price": 47.87,
+   "yield": 0.04525,
+   "divGrowth": 0.025,
+   "priceGrowth": 0.0316,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "STAG": {
    "currency": "USD",
-   "price": 36.22,
-   "yield": 0.03556,
+   "price": 37.91,
+   "yield": 0.03398,
    "divGrowth": -0.01,
-   "priceGrowth": 0.046,
+   "priceGrowth": 0.0507,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "T": {
    "currency": "USD",
-   "price": 23.62,
-   "yield": 0.04708,
-   "divGrowth": -0.0613,
-   "priceGrowth": -0.0295,
+   "price": 24.44,
+   "yield": 0.0455,
+   "divGrowth": -0.0612,
+   "priceGrowth": -0.0262,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "TXN": {
    "currency": "USD",
-   "price": 299.9,
-   "yield": 0.01927,
-   "divGrowth": 0.1184,
-   "priceGrowth": 0.1484,
+   "price": 293.69,
+   "yield": 0.01968,
+   "divGrowth": 0.1182,
+   "priceGrowth": 0.1458,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "VIG": {
    "currency": "USD",
-   "price": 241.9,
-   "yield": 0.01507,
-   "divGrowth": 0.0742,
-   "priceGrowth": 0.1085,
+   "price": 245.15,
+   "yield": 0.01563,
+   "divGrowth": 0.08,
+   "priceGrowth": 0.1098,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "VYM": {
    "currency": "USD",
-   "price": 157.88,
-   "yield": 0.02328,
-   "divGrowth": 0.0487,
-   "priceGrowth": 0.0765,
+   "price": 161.22,
+   "yield": 0.01693,
+   "divGrowth": 0.0144,
+   "priceGrowth": 0.0787,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "VZ": {
    "currency": "USD",
-   "price": 50.11,
-   "yield": 0.05616,
-   "divGrowth": 0.0216,
-   "priceGrowth": 0.0022,
+   "price": 51.29,
+   "yield": 0.05486,
+   "divGrowth": 0.0215,
+   "priceGrowth": 0.0046,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "WMT": {
    "currency": "USD",
-   "price": 121.78,
-   "yield": 0.00815,
+   "price": 124.71,
+   "yield": 0.00795,
    "divGrowth": 0.043,
-   "priceGrowth": 0.1861,
+   "priceGrowth": 0.1886,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   },
   "XOM": {
    "currency": "USD",
-   "price": 154.31,
-   "yield": 0.02696,
-   "divGrowth": 0.0349,
-   "priceGrowth": 0.0631,
+   "price": 160.16,
+   "yield": 0.02597,
+   "divGrowth": 0.0348,
+   "priceGrowth": 0.067,
    "years": 10,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-24"
   }
  }
 }
